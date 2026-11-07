@@ -39,7 +39,7 @@ This analysis was performed in QGIS. The full workflow was as follows:
 
 ## Findings
 
-Overall, Biketown vehicles traveled a collective 5,9972,111 km in Q1 2026, 4,570,064 (76.2%) of which were on routes recommended by the Portland Bike Map.
+Overall, Biketown vehicles traveled a collective 5,972,111 km in Q1 2026, 4,570,064 (76.2%) of which were on routes recommended by the Portland Bike Map.
 
 The heaviest used corridors were downtown and across the six bridges between East and West Portland. This makes sense, given that downtown has the highest transit, population, and Biketown station densities in the city, and that the bridges serve as vital connectors between downtown and the geographically larger east side of the city. However, most roadways downtown are already recommended bike routes, including all six Biketown-able bridges. As such, most of the downtown trips were along recommended routes, and the non-recommended routes with the highest bike activity were mostly east of the river.
 
@@ -117,7 +117,7 @@ The interactive map below shows all road segments in the final dataset. Segments
 
 ## Site Visits
 
-Several road names appeal multiple times in the top 10 list, indicating that the desire paths for bike infrastructure might be longer than the census block boundaries used in this analysis. Even more interesting is that several of these are adjacent to existing bike paths or neighborhood greenways. I decided to go investigate. I rented a Biketown on a Tuesday afternoon to visit these highly used portions of SE Division and NE 7th, and to compare the experience of riding on these "desire paths" to the experience of riding on their parallel neighborhood greenways on SE Clinton and NE 9th.
+Several road names appear multiple times in the top 10 list, indicating that the desire paths for bike infrastructure might be longer than the census block boundaries used in this analysis. Even more interesting is that several of these are adjacent to existing bike paths or neighborhood greenways. I decided to go investigate. I rented a Biketown on a Tuesday afternoon to visit these highly used portions of SE Division and NE 7th, and to compare the experience of riding on these "desire paths" to the experience of riding on their parallel neighborhood greenways on SE Clinton and NE 9th.
 
 
 ### SE Divison/Clinton St
