@@ -35,7 +35,7 @@ This analysis was performed in QGIS. The full workflow was as follows:
 5.	Translated the Portland census block group shapefile 10m to the north and 10m west. Because census block group boundaries are typically situated along roadways, lots of these boundaries overlapped with Biketown segments. I translated the blocks slightly to ensure Biketown segments fit cleanly into a single block group, even if the choice of which was somewhat arbitrary, and to avoid any unexpected behavior these overlaps might cause.
 6.	Used the Join Attributes by Location tool to assign the block group GEOID to each Biketown segment shapefile as a new field. I used a one-to-one join with the largest overlap to further reduce the impact of segment-block group overlaps.
 7.	Used the aggregate tool to merge the Biketown segments into larger segments based on street name and block group GEOID. Each segment in the new Biketown dataset includes all sections of a given roadway within a given block group, and the summed total of those segments' vehicle-kilometers traveled.
-8.	Used the Join Attributes by Location tool again, this time using the buffered Bike Map layer as the overlay, to create a new attribute in the aggregated Biketown segments based on whether the majority of the new segment is located within the Bike Map buffer. This was similarly performed with a one-to-one join using the greatest overlap. This categorizes Biketown-Block Group segments as within the Bike Map network or outside the network, and ensures segments that interest the Bike Map network but are not themselves Bike Map routes are excluded.
+8.	Used the Join Attributes by Location tool again, this time using the buffered Bike Map layer as the overlay, to create a new attribute in the aggregated Biketown segments based on whether the majority of the new segment is located within the Bike Map buffer. This was similarly performed with a one-to-one join using the greatest overlap. This categorizes Biketown-Block Group segments as within the Bike Map network or outside the network, and ensures segments that intersect the Bike Map network but are not themselves Bike Map routes are excluded.
 
 ## Findings
 
@@ -120,7 +120,7 @@ The interactive map below shows all road segments in the final dataset. Segments
 Several road names appear multiple times in the top 10 list, indicating that the desire paths for bike infrastructure might be longer than the census block boundaries used in this analysis. Even more interesting is that several of these are adjacent to existing bike paths or neighborhood greenways. I decided to go investigate. I rented a Biketown on a Tuesday afternoon to visit these highly used portions of SE Division and NE 7th, and to compare the experience of riding on these "desire paths" to the experience of riding on their parallel neighborhood greenways on SE Clinton and NE 9th.
 
 
-### SE Divison/Clinton St
+### SE Division/Clinton St
 
 It's worth noting that while SE Division has some of the highest non-greenway cycling activity in Portland, the adjacent greenways on SE Caruthers and SE Clinton are still the more popular routes. These roads exist along a very busy cycling corridor in the city, providing one of few connections between MAX lightrail and Streetcar lines, the southern edge of the Eastbank Esplanade and Springwater Corridor trails, the Tilikum Crossing Bridge, and the Oregon Museum of Science and Industry to the west with the commercial corridor on SE Division St and the rest Southeast Portland to the east.
 
